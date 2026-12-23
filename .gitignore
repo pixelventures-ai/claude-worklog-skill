@@ -2,3 +2,6 @@
 *.log
 
 graphify-out/
+
+# Personal notes stay on the machine that made them
+/CLAUDE.md
